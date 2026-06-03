@@ -1,0 +1,26 @@
+timestamp,operation,database_name,backup_status,recovery_status,file_path,error_message
+2026-05-28 15:12:51,BACKUP,banking_system,Success,,c:\Users\U-ser\Desktop\py_sql\backups\banking_system_backup_20260528_151251.sql,
+2026-05-28 15:47:00,BACKUP,banking_system,Success,,bank_db_backup.sql,
+2026-05-28 15:47:55,BACKUP,banking_system,Success,,bank_db_backup.sql,
+2026-05-28 15:57:30,BACKUP,banking_system,Success,,c:\Users\U-ser\Desktop\py_sql\backups\banking_system_backup_20260528_155730.zip,
+2026-05-28 15:57:40,BACKUP,banking_system,Success,,c:\Users\U-ser\Desktop\py_sql\backups\banking_system_backup_20260528_155740.zip,
+2026-05-28 16:00:38,BACKUP,banking_system,Success,,c:\Users\U-ser\Desktop\py_sql\backups\banking_system_backup_20260528_160038.zip,
+2026-05-28 16:03:06,RECOVERY,airline,,Failed,airline_db_backup.sql,[Errno 2] No such file or directory: 'airline_db_backup.sql'
+2026-05-28 16:06:44,RECOVERY,bank,,Success,backups/banking_system_backup_20260528_160038.zip,
+2026-05-28 16:07:09,BACKUP,banking_system,Failed,,c:\Users\U-ser\Desktop\py_sql\backups\banking_system_backup_20260528_160709.sql,"mysqldump: [Warning] Using a password on the command line interface can be insecure.
+mysqldump: Got error: 1049: Unknown database 'banking_system' when selecting the database
+"
+2026-05-28 16:07:19,BACKUP,banking_system,Failed,,c:\Users\U-ser\Desktop\py_sql\backups\banking_system_backup_20260528_160719.sql,"mysqldump: [Warning] Using a password on the command line interface can be insecure.
+mysqldump: Got error: 1049: Unknown database 'banking_system' when selecting the database
+"
+2026-05-28 16:07:39,BACKUP,bank,Success,,c:\Users\U-ser\Desktop\py_sql\backups\bank_backup_20260528_160739.zip,
+2026-06-03 13:49:33,BACKUP,bank,Failed,,backups\bank_backup.sql,mysqldump: Got error: 1045: Access denied for user 'root'@'localhost' (using password: NO) when trying to connect
+2026-06-03 13:49:55,BACKUP,bank,Success,,backups\bank_backup.sql,
+2026-06-03 13:56:48,BACKUP,bank,Success,,backups\bank_backup.zip,
+2026-06-03 14:03:32,BACKUP,bank,Success,,backups\bank_backup.zip,
+2026-06-03 14:03:47,BACKUP,bank,Success,,backups\bank_backup.zip,
+2026-06-03 14:08:45,BACKUP,bank,Failed,,backups\bank_backup.sql,mysqldump: Got error: 1045: Access denied for user 'ODBC'@'localhost' (using password: NO) when trying to connect
+2026-06-03 14:09:03,BACKUP,bank,Success,,backups\bank_backup.zip,
+2026-06-03 14:09:12,BACKUP,bank,Success,,backups\bank_backup.zip,
+2026-06-03 14:17:02,BACKUP,bank,Success,,backups\bank_backup.zip,
+2026-06-03 14:17:09,BACKUP,bank,Success,,backups\bank_backup.zip,
